@@ -1,0 +1,295 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.5cm,headheight=15pt]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{siunitx}
+\usepackage{hyperref}
+
+\sisetup{output-decimal-marker={,}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Corrigé -- Fiches d'exercices pour Maximilien (12)}
+\fancyhead[R]{Matteo Dubresson}
+\fancyfoot[C]{\thepage}
+
+\title{Corrigé de la fiche d'exercices \\ pour Maximilien (12)}
+\date{13/12/2026}
+\author{}
+
+\titlespacing*{\subsection}{0pt}{5ex plus 0.5ex minus 0.2ex}{1.5ex plus 0.2ex}
+
+\begin{document}
+
+\maketitle
+
+%=================================================
+\subsection*{Exercice 1 :}
+
+$f(x) = (x+2)\,\mathrm{e}^{-x}$ sur $\mathbb{R}$.
+
+\begin{enumerate}
+  \item
+  \begin{enumerate}
+    \item On a $\displaystyle\lim_{x\to-\infty}(x+2) = -\infty$ et $\displaystyle\lim_{x\to-\infty}\mathrm{e}^{-x} = +\infty$.
+    Par produit,
+    \[
+      \lim_{x\to-\infty} f(x) = -\infty.
+    \]
+
+    \item On écrit $f(x) = x\,\mathrm{e}^{-x} + 2\,\mathrm{e}^{-x}$.
+    Par croissances comparées, $\displaystyle\lim_{x\to+\infty} x\,\mathrm{e}^{-x} = 0$, et $\displaystyle\lim_{x\to+\infty}\mathrm{e}^{-x} = 0$.
+    Donc
+    \[
+      \lim_{x\to+\infty} f(x) = 0.
+    \]
+    Interprétation : la courbe $\mathcal{C}_f$ admet la droite d'équation $y = 0$ (l'axe des abscisses) comme asymptote horizontale en $+\infty$.
+  \end{enumerate}
+
+  \item $f$ est dérivable sur $\mathbb{R}$ comme produit de fonctions dérivables. On pose $u(x) = x+2$ et $v(x) = \mathrm{e}^{-x}$, donc $u'(x) = 1$ et $v'(x) = -\mathrm{e}^{-x}$. Alors, pour tout réel $x$ :
+  \[
+    f'(x) = \mathrm{e}^{-x} - (x+2)\,\mathrm{e}^{-x} = (1 - x - 2)\,\mathrm{e}^{-x} = -(x+1)\,\mathrm{e}^{-x}.
+  \]
+  Comme $\mathrm{e}^{-x} > 0$, $f'(x)$ est du signe de $-(x+1)$ :
+  \begin{itemize}
+    \item $f'(x) > 0$ si $x < -1$ ;
+    \item $f'(x) = 0$ si $x = -1$ ;
+    \item $f'(x) < 0$ si $x > -1$.
+  \end{itemize}
+  De plus $f(-1) = (-1+2)\,\mathrm{e}^{1} = \mathrm{e}$.
+
+  \[
+  \renewcommand{\arraystretch}{1.6}
+  \begin{array}{c|ccccc}
+    x & -\infty & & -1 & & +\infty \\ \hline
+    f'(x) & & + & 0 & - & \\ \hline
+    f & -\infty & \nearrow & \mathrm{e} & \searrow & 0
+  \end{array}
+  \]
+
+  \item $f'$ est dérivable sur $\mathbb{R}$. Avec $f'(x) = -(x+1)\,\mathrm{e}^{-x}$ :
+  \[
+    f''(x) = -\mathrm{e}^{-x} + (x+1)\,\mathrm{e}^{-x} = x\,\mathrm{e}^{-x}.
+  \]
+
+  \item Comme $\mathrm{e}^{-x} > 0$, $f''(x)$ est du signe de $x$ :
+  \begin{itemize}
+    \item $f''(x) \leq 0$ sur $]-\infty\,;0]$, donc $f$ est \textbf{concave} sur $]-\infty\,;0]$ ;
+    \item $f''(x) \geq 0$ sur $[0\,;+\infty[$, donc $f$ est \textbf{convexe} sur $[0\,;+\infty[$.
+  \end{itemize}
+  $f''$ s'annule en $0$ en changeant de signe : $\mathcal{C}_f$ admet un \textbf{point d'inflexion} d'abscisse $0$. Comme $f(0) = 2$, il s'agit du point $A(0\,;2)$.
+
+  \item
+  \begin{enumerate}
+    \item La tangente $T$ au point d'abscisse $0$ a pour équation $y = f'(0)(x-0) + f(0)$.
+    On a $f'(0) = -(0+1)\,\mathrm{e}^{0} = -1$ et $f(0) = 2$, donc
+    \[
+      T : y = -x + 2.
+    \]
+
+    \item $f$ est concave sur $]-\infty\,;0]$ : sur cet intervalle, $\mathcal{C}_f$ est \textbf{en dessous} de ses tangentes, donc de $T$.\\
+    $f$ est convexe sur $[0\,;+\infty[$ : sur cet intervalle, $\mathcal{C}_f$ est \textbf{au-dessus} de ses tangentes, donc de $T$.\\
+    $\mathcal{C}_f$ et $T$ ont pour unique point commun $A(0\,;2)$, où la courbe traverse sa tangente (point d'inflexion).
+  \end{enumerate}
+\end{enumerate}
+
+\bigskip
+
+%=================================================
+\subsection*{Exercice 2 :}
+
+$g(x) = \ln(x)$ sur $]0\,;+\infty[$.
+
+\medskip
+\textbf{Partie A -- Étude de la convexité}
+
+\begin{enumerate}
+  \item Pour tout $x > 0$ :
+  \[
+    g'(x) = \frac{1}{x}, \qquad g''(x) = -\frac{1}{x^2}.
+  \]
+  Comme $x^2 > 0$, on a $g''(x) < 0$ sur $]0\,;+\infty[$ : $g$ est \textbf{concave} sur $]0\,;+\infty[$.
+
+  \item $T_1 : y = g'(1)(x-1) + g(1)$ avec $g'(1) = 1$ et $g(1) = 0$. Donc
+  \[
+    T_1 : y = x - 1.
+  \]
+
+  \item $g$ est concave sur $]0\,;+\infty[$, donc sa courbe est en dessous de chacune de ses tangentes, en particulier de $T_1$. Ainsi, pour tout $x > 0$ :
+  \[
+    \ln(x) \leq x - 1.
+  \]
+
+  \item Soit $x > 0$. Alors $\dfrac{1}{x} > 0$, et on peut appliquer l'inégalité précédente à $\dfrac{1}{x}$ :
+  \[
+    \ln\!\left(\frac{1}{x}\right) \leq \frac{1}{x} - 1
+    \quad\Longleftrightarrow\quad
+    -\ln(x) \leq \frac{1}{x} - 1
+    \quad\Longleftrightarrow\quad
+    \ln(x) \geq 1 - \frac{1}{x}.
+  \]
+  En combinant avec la question 3, on obtient, pour tout $x > 0$ :
+  \[
+    1 - \frac{1}{x} \leq \ln(x) \leq x - 1.
+  \]
+\end{enumerate}
+
+\medskip
+\textbf{Partie B -- Une comparaison classique}
+
+\begin{enumerate}
+  \setcounter{enumi}{4}
+  \item $T_e : y = g'(\mathrm{e})(x - \mathrm{e}) + g(\mathrm{e})$ avec $g'(\mathrm{e}) = \dfrac{1}{\mathrm{e}}$ et $g(\mathrm{e}) = 1$. Donc
+  \[
+    T_e : y = \frac{x - \mathrm{e}}{\mathrm{e}} + 1 = \frac{x}{\mathrm{e}}.
+  \]
+
+  \item Comme $g$ est concave, sa courbe est en dessous de $T_e$ : pour tout $x > 0$,
+  \[
+    \ln(x) \leq \frac{x}{\mathrm{e}}.
+  \]
+  \emph{Cas d'égalité.} Posons $h(x) = \dfrac{x}{\mathrm{e}} - \ln(x)$ sur $]0\,;+\infty[$. Alors
+  \[
+    h'(x) = \frac{1}{\mathrm{e}} - \frac{1}{x} = \frac{x - \mathrm{e}}{\mathrm{e}\,x}.
+  \]
+  $h'(x) < 0$ sur $]0\,;\mathrm{e}[$ et $h'(x) > 0$ sur $]\mathrm{e}\,;+\infty[$. Donc $h$ admet un minimum en $\mathrm{e}$, égal à $h(\mathrm{e}) = 1 - 1 = 0$. Ainsi $h(x) > 0$ pour tout $x \neq \mathrm{e}$ : l'égalité $\ln(x) = \dfrac{x}{\mathrm{e}}$ a lieu si et seulement si $x = \mathrm{e}$.
+
+  \item On prend $x = \pi$. Comme $\pi \neq \mathrm{e}$, on a l'inégalité stricte
+  \[
+    \ln(\pi) < \frac{\pi}{\mathrm{e}}.
+  \]
+  En multipliant par $\mathrm{e} > 0$ : $\mathrm{e}\ln(\pi) < \pi$, soit $\ln(\pi^{\mathrm{e}}) < \pi = \ln(\mathrm{e}^{\pi})$.
+  La fonction $\ln$ étant strictement croissante, on conclut :
+  \[
+    \pi^{\mathrm{e}} < \mathrm{e}^{\pi}.
+  \]
+\end{enumerate}
+
+\bigskip
+
+%=================================================
+\subsection*{Exercice 3 :}
+
+\begin{enumerate}
+  \item \textbf{Réponse b)} $\dfrac{2x}{x^2+1}$.\\
+  $f = \ln(u)$ avec $u(x) = x^2+1 > 0$ et $u'(x) = 2x$. Donc $f'(x) = \dfrac{u'(x)}{u(x)} = \dfrac{2x}{x^2+1}$.
+
+  \item \textbf{Réponse b)} convexe sur $\mathbb{R}$.\\
+  $g = \mathrm{e}^{u}$ avec $u(x) = x^2 - 2x$ et $u'(x) = 2x - 2$. Alors
+  \[
+    g'(x) = (2x-2)\,\mathrm{e}^{x^2-2x},
+  \]
+  \[
+    g''(x) = 2\,\mathrm{e}^{x^2-2x} + (2x-2)^2\,\mathrm{e}^{x^2-2x}
+    = (4x^2 - 8x + 6)\,\mathrm{e}^{x^2-2x}.
+  \]
+  Or $4x^2 - 8x + 6 = 4(x-1)^2 + 2 > 0$ pour tout réel $x$, et $\mathrm{e}^{x^2-2x} > 0$. Donc $g''(x) > 0$ sur $\mathbb{R}$ et $g$ est convexe sur $\mathbb{R}$.
+
+  \item \textbf{Réponse b)} $1$.\\
+  $h'(x) = 3x^2 - 6x + 2$ et $h''(x) = 6x - 6 = 6(x-1)$.
+  $h''$ s'annule en $1$ en changeant de signe (négative avant $1$, positive après), donc la courbe de $h$ admet un unique point d'inflexion, d'abscisse $1$.
+
+  \item \textbf{Réponse b)} $f(x) \geq f(a) + f'(a)(x-a)$.\\
+  Si $f$ est convexe et dérivable sur $I$, sa courbe est au-dessus de chacune de ses tangentes. La tangente en $a$ a pour équation $y = f(a) + f'(a)(x-a)$, d'où l'inégalité.
+  Les autres réponses sont fausses en général : par exemple, $f(x) = x^2$ est convexe, mais $f'(-1) = -2 < 0$ (réponse c) et $f(0) = 0 < f(1)$ contredit la réponse d) en prenant $a = 1$, $x = 0$.
+\end{enumerate}
+
+\bigskip
+
+%=================================================
+\subsection*{Exercice 4 :}
+
+$f(x) = x^2\ln(x)$ sur $]0\,;+\infty[$.
+
+\begin{enumerate}
+  \item \textbf{En $+\infty$ :} $\displaystyle\lim_{x\to+\infty} x^2 = +\infty$ et $\displaystyle\lim_{x\to+\infty}\ln(x) = +\infty$, donc par produit
+  \[
+    \lim_{x\to+\infty} f(x) = +\infty.
+  \]
+  \textbf{En $0$ :} par croissances comparées, $\displaystyle\lim_{x\to 0^+} x^2\ln(x) = 0$, donc
+  \[
+    \lim_{x\to 0} f(x) = 0.
+  \]
+
+  \item
+  \begin{enumerate}
+    \item $f$ est dérivable sur $]0\,;+\infty[$ comme produit de fonctions dérivables, et pour tout $x > 0$ :
+    \[
+      f'(x) = 2x\ln(x) + x^2\cdot\frac{1}{x} = 2x\ln(x) + x = x\,(2\ln(x) + 1).
+    \]
+
+    \item Comme $x > 0$, $f'(x)$ est du signe de $2\ln(x) + 1$ :
+    \[
+      2\ln(x) + 1 \geq 0 \iff \ln(x) \geq -\frac{1}{2} \iff x \geq \mathrm{e}^{-1/2}.
+    \]
+    Donc $f'(x) < 0$ sur $\left]0\,;\mathrm{e}^{-1/2}\right[$, $f'(x) = 0$ en $\mathrm{e}^{-1/2}$ et $f'(x) > 0$ sur $\left]\mathrm{e}^{-1/2}\,;+\infty\right[$.\\
+    On calcule $f\!\left(\mathrm{e}^{-1/2}\right) = \left(\mathrm{e}^{-1/2}\right)^2\ln\!\left(\mathrm{e}^{-1/2}\right) = \mathrm{e}^{-1}\times\left(-\dfrac{1}{2}\right) = -\dfrac{1}{2\mathrm{e}}$.
+
+    \[
+    \renewcommand{\arraystretch}{1.8}
+    \begin{array}{c|ccccc}
+      x & 0 & & \mathrm{e}^{-1/2} & & +\infty \\ \hline
+      f'(x) & & - & 0 & + & \\ \hline
+      f & 0 & \searrow & -\dfrac{1}{2\mathrm{e}} & \nearrow & +\infty
+    \end{array}
+    \]
+
+    \item $f$ est décroissante puis croissante, avec un changement de sens en $\mathrm{e}^{-1/2}$ : son minimum sur $]0\,;+\infty[$ est
+    \[
+      f\!\left(\mathrm{e}^{-1/2}\right) = -\frac{1}{2\mathrm{e}}.
+    \]
+  \end{enumerate}
+
+  \item
+  \begin{enumerate}
+    \item $f'(x) = 2x\ln(x) + x$, donc pour tout $x > 0$ :
+    \[
+      f''(x) = 2\ln(x) + 2x\cdot\frac{1}{x} + 1 = 2\ln(x) + 3.
+    \]
+
+    \item $2\ln(x) + 3 \geq 0 \iff \ln(x) \geq -\dfrac{3}{2} \iff x \geq \mathrm{e}^{-3/2}$.
+    \begin{itemize}
+      \item $f'' \leq 0$ sur $\left]0\,;\mathrm{e}^{-3/2}\right]$ : $f$ est \textbf{concave} sur cet intervalle ;
+      \item $f'' \geq 0$ sur $\left[\mathrm{e}^{-3/2}\,;+\infty\right[$ : $f$ est \textbf{convexe} sur cet intervalle.
+    \end{itemize}
+
+    \item $f''$ s'annule en $\mathrm{e}^{-3/2}$ en changeant de signe : la courbe admet un \textbf{point d'inflexion} d'abscisse $\mathrm{e}^{-3/2}$. Son ordonnée est
+    \[
+      f\!\left(\mathrm{e}^{-3/2}\right) = \mathrm{e}^{-3}\times\left(-\frac{3}{2}\right) = -\frac{3}{2\mathrm{e}^{3}}.
+    \]
+    Le point d'inflexion est donc $\left(\mathrm{e}^{-3/2}\,;\,-\dfrac{3}{2\mathrm{e}^{3}}\right)$.
+  \end{enumerate}
+
+  \item
+  \begin{enumerate}
+    \item Soit $x \in \left]0\,;\mathrm{e}^{-1/2}\right]$. Comme $\mathrm{e}^{-1/2} < 1$, on a $0 < x < 1$, donc $\ln(x) < 0$ et $f(x) = x^2\ln(x) < 0 < 1$.
+    L'équation $f(x) = 1$ n'a donc pas de solution sur $\left]0\,;\mathrm{e}^{-1/2}\right]$.
+
+    \item Sur $J = \left[\mathrm{e}^{-1/2}\,;+\infty\right[$ :
+    \begin{itemize}
+      \item $f$ est continue (car dérivable) ;
+      \item $f$ est strictement croissante (d'après le tableau de variations) ;
+      \item $f\!\left(\mathrm{e}^{-1/2}\right) = -\dfrac{1}{2\mathrm{e}} < 1$ et $\displaystyle\lim_{x\to+\infty} f(x) = +\infty$, donc $1$ est compris entre $f\!\left(\mathrm{e}^{-1/2}\right)$ et la limite de $f$ en $+\infty$.
+    \end{itemize}
+    D'après le corollaire du théorème des valeurs intermédiaires (fonction continue strictement monotone), l'équation $f(x) = 1$ admet une \textbf{unique} solution $\alpha$ sur $J$.
+
+    \medskip
+    Encadrement : $1$ et $2$ appartiennent à $J$ (car $\mathrm{e}^{-1/2} \approx 0{,}61 < 1$), et
+    \[
+      f(1) = 0 < 1, \qquad f(2) = 4\ln(2) \approx 2{,}77 > 1.
+    \]
+    Comme $f$ est strictement croissante sur $J$, on a $f(1) < f(\alpha) < f(2)$, donc $1 < \alpha < 2$, c'est-à-dire $\alpha \in ]1\,;2[$.
+
+    \item Sur $\left]0\,;\mathrm{e}^{-1/2}\right]$ il n'y a aucune solution, et sur $\left[\mathrm{e}^{-1/2}\,;+\infty\right[$ il y en a exactement une. L'équation $f(x) = 1$ admet donc \textbf{une unique solution} $\alpha$ sur $]0\,;+\infty[$, avec $\alpha \in ]1\,;2[$ (on trouve $\alpha \approx 1{,}53$).
+  \end{enumerate}
+\end{enumerate}
+
+\end{document}
