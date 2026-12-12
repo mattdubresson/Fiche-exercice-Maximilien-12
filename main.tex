@@ -1,0 +1,173 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.5cm,headheight=15pt]{geometry}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{siunitx}
+\usepackage{hyperref}
+
+\sisetup{output-decimal-marker={,}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Fiches d'exercices pour Maximilien (12)}
+\fancyhead[R]{Matteo Dubresson}
+\fancyfoot[C]{\thepage}
+
+\title{Fiche d'exercices \\ pour Maximilien (12)}
+\date{13/12/2026}
+\author{}
+
+\titlespacing*{\subsection}{0pt}{5ex plus 0.5ex minus 0.2ex}{1.5ex plus 0.2ex}
+
+
+\begin{document}
+
+\maketitle
+
+\subsection*{Exercice 1 :}
+
+Soit $f$ la fonction définie sur $\mathbb{R}$ par
+\[
+  f(x) = (x+2)\,\mathrm{e}^{-x}.
+\]
+On note $\mathcal{C}_f$ sa courbe représentative dans un repère orthonormé.
+
+\begin{enumerate}
+  \item
+  \begin{enumerate}
+    \item Déterminer la limite de $f$ en $-\infty$.
+    \item Déterminer la limite de $f$ en $+\infty$.
+    Interpréter graphiquement ce résultat.
+  \end{enumerate}
+
+  \item Calculer $f'(x)$, puis dresser le tableau de variations complet de $f$.
+
+  \item Calculer $f''(x)$.
+
+  \item Étudier la convexité de $f$ sur $\mathbb{R}$. La courbe $\mathcal{C}_f$ admet-elle un point d'inflexion ? Si oui, préciser ses coordonnées.
+
+  \item
+  \begin{enumerate}
+    \item Déterminer une équation de la tangente $T$ à $\mathcal{C}_f$ au point d'abscisse $0$.
+    \item En déduire la position relative de $\mathcal{C}_f$ et de $T$ sur $\mathbb{R}$.
+  \end{enumerate}
+\end{enumerate}
+
+\bigskip
+
+%-------------------------------------------------
+\subsection*{Exercice 2 :}
+
+On considère la fonction $g$ définie sur $]0\,;+\infty[$ par $g(x) = \ln(x)$.
+
+\medskip
+\textbf{Partie A -- Étude de la convexité}
+
+\begin{enumerate}
+  \item Calculer $g'(x)$ et $g''(x)$ pour tout $x > 0$. En déduire que $g$ est concave sur $]0\,;+\infty[$.
+  \item Déterminer l'équation de la tangente $T_1$ à la courbe de $g$ au point d'abscisse $1$.
+  \item En déduire que, pour tout $x > 0$, $\ln(x) \leq x - 1$.
+  \item Avec ce qui précède, montrer que, pour tout $x > 0$,
+  \[
+    1 - \frac{1}{x} \leq \ln(x) \leq x - 1.
+  \]
+\end{enumerate}
+
+\medskip
+\textbf{Partie B -- Une comparaison classique}
+
+\begin{enumerate}
+  \setcounter{enumi}{4}
+  \item Déterminer l'équation de la tangente $T_e$ à la courbe de $g$ au point d'abscisse $\mathrm{e}$.
+  \item En déduire que, pour tout $x > 0$, $\ln(x) \leq \dfrac{x}{\mathrm{e}}$, avec égalité si et seulement si $x = \mathrm{e}$.
+  \item En choisissant une valeur judicieuse de $x$, comparer les nombres $\pi^{\mathrm{e}}$ et $\mathrm{e}^{\pi}$.
+\end{enumerate}
+
+\bigskip
+
+%-------------------------------------------------
+\subsection*{Exercice 3 :}
+
+\emph{QCM : pour chaque question, une seule des quatre réponses est exacte. Toute réponse doit être justifiée.}
+
+\begin{enumerate}
+  \item Soit $f$ la fonction définie sur $\mathbb{R}$ par $f(x) = \ln(x^2+1)$. Pour tout réel $x$, $f'(x)$ est égal à :
+  \begin{enumerate}
+    \item $\dfrac{1}{x^2+1}$
+    \item $\dfrac{2x}{x^2+1}$
+    \item $2x\ln(x^2+1)$
+    \item $\dfrac{2}{x}$
+  \end{enumerate}
+
+  \item Soit $g$ la fonction définie sur $\mathbb{R}$ par $g(x) = \mathrm{e}^{x^2-2x}$. La fonction $g$ est :
+  \begin{enumerate}
+    \item concave sur $\mathbb{R}$
+    \item convexe sur $\mathbb{R}$
+    \item convexe uniquement sur $[1\,;+\infty[$
+    \item concave sur $]-\infty\,;1]$ et convexe sur $[1\,;+\infty[$
+  \end{enumerate}
+
+  \item Soit $h$ la fonction définie sur $\mathbb{R}$ par $h(x) = x^3 - 3x^2 + 2x$. La courbe de $h$ admet un point d'inflexion d'abscisse :
+  \begin{enumerate}
+    \item $0$
+    \item $1$
+    \item $2$
+    \item elle n'admet aucun point d'inflexion
+  \end{enumerate}
+
+  \item Soit $f$ une fonction convexe et dérivable sur un intervalle $I$, et soit $a \in I$. Alors, pour tout $x \in I$ :
+  \begin{enumerate}
+    \item $f(x) \leq f(a) + f'(a)(x-a)$
+    \item $f(x) \geq f(a) + f'(a)(x-a)$
+    \item $f'(a) \geq 0$
+    \item $f(x) \geq f(a)$
+  \end{enumerate}
+\end{enumerate}
+
+\bigskip
+
+%-------------------------------------------------
+\subsection*{Exercice 4 :}
+
+Soit $f$ la fonction définie sur $]0\,;+\infty[$ par
+\[
+  f(x) = x^2 \ln(x).
+\]
+
+\begin{enumerate}
+  \item Déterminer la limite de $f$ en $+\infty$ et en $0$. 
+
+  \item
+  \begin{enumerate}
+    \item Calculer $f'(x)$
+    \item Étudier le signe de $f'(x)$ et dresser le tableau de variations de $f$.
+    \item Calculer la valeur exacte du minimum de $f$ sur $]0\,;+\infty[$.
+  \end{enumerate}
+
+  \item
+  \begin{enumerate}
+    \item Montrer que, pour tout $x > 0$, $f''(x) = 2\ln(x) + 3$.
+    \item En déduire les intervalles sur lesquels $f$ est convexe, puis concave.
+    \item La courbe de $f$ admet-elle un point d'inflexion ? Préciser ses coordonnées.
+  \end{enumerate}
+
+  \item
+  \begin{enumerate}
+    \item Montrer que l'équation $f(x) = 1$ n'a pas de solution sur $\left]0\,;\mathrm{e}^{-1/2}\right]$.
+    \item Montrer que l'équation $f(x) = 1$ admet une unique solution $\alpha$ sur $\left[\mathrm{e}^{-1/2}\,;+\infty\right[$, et que $\alpha \in ]1\,;2[$.
+    \item Conclure sur le nombre de solutions de l'équation $f(x)=1$ sur $]0\,;+\infty[$.
+  \end{enumerate}
+\end{enumerate}
+
+
+
+
+\end{document}
